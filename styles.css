@@ -1,0 +1,8 @@
+/* Você pode adicionar estilos customizados aqui se quiser */
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+button:focus {
+  outline: none;
+}
